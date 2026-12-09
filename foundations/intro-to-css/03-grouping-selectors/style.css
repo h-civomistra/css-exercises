@@ -1,1 +1,15 @@
-/* Add CSS Styling */
+.black-and-white
+.black-and-yellow{
+    font-size: 28px;
+    font-family: "Helvetica","Times New Roman",sans-serif;
+}
+
+.black-and-white {
+    color: white;
+    background-color: black;
+    font-weight:bold;
+}
+
+.black-and-yellow {
+    background-color: yellow;
+}
