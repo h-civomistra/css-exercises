@@ -1,5 +1,5 @@
 body {
-  background: gray;
+  background: grey;
   font-family: sans-serif;
 }
 
@@ -7,14 +7,34 @@ body {
   width: 400px;
   background: white;
   margin: 16px auto;
+  padding: 8px;
 }
 
-.title,
-.content,
+.title {
+  background: dodgerblue;
+  margin-bottom: 8px;
+  font-size: 16px;
+  padding: 8px;
+}
+
+.content {
+  background: dodgerblue;
+  margin-bottom: 8px;
+  padding: 16px 8px;
+}
+
 .button-container {
   background: dodgerblue;
+  margin-bottom: 8px;
+  font-size: 16px;
+  padding: 8px;
 }
 
 button {
+  display: block;
+  margin:auto;
+  padding: 8px 24px;
+  text-align: center;
+  font-size: 16px;
   background: white;
 }
